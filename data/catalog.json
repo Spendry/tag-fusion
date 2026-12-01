@@ -508,6 +508,18 @@
   ]
  },
  {
+  "name": "Human Structures",
+  "url": "https://renjianjiegou.com/en/",
+  "description": "One writer's essays and books on philosophy and everyday choices, in English and Chinese, drafted and translated with AI help.",
+  "category": "Learn & think",
+  "tags": [
+   "philosophy",
+   "writing",
+   "culture",
+   "indie"
+  ]
+ },
+ {
   "name": "Hydra",
   "url": "https://hydra.ojack.xyz/",
   "description": "Live-code video synthesis in the browser, patched together like an analog modular.",

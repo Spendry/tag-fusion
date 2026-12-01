@@ -1,6 +1,6 @@
 # TagFusion
 
-> TagFusion is a hand-picked directory of 146 independent websites, browsed by broad categories and combinable tags.
+> TagFusion is a hand-picked directory of 147 independent websites, browsed by broad categories and combinable tags.
 
 ## Public pages
 
